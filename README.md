@@ -12,6 +12,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gideon211)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gideonkwarteng/)
 [![Portfolio](https://img.shields.io/badge/gideonkwarteng.vercel.app-%232b2b2b.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gideonkwarteng.vercel.app)
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=300&section=header&text=Building%20Better%20Travel&fontSize=60&animation=fadeIn&desc=Gideon%20Kwarteng&descSize=30&descAlignY=65&fontAlignY=35" alt="Gideon Kwarteng — Building Better Travel"/>
@@ -54,7 +55,7 @@
 | Storefront | [TravioGhana](https://www.travioghana.com) // [TravioAfrica](https://travioafrica.com) |
 | Partners   | [Supplier Portal](https://supplier.travioghana.com) |
 | Source     | [Storefront](https://github.com/Expedition-Go-Tours/TravioGhana-Store) // [API](https://github.com/Expedition-Go-Tours/Expedition-Go-Backend-v2) // [Admin](https://github.com/Expedition-Go-Tours/TravioGhana-Admin) // [Fleet](https://github.com/Expedition-Go-Tours/Expedition-Go-Fleet-Management-System) |
-| Personal   | [Portfolio](https://gideonkwarteng.vercel.app) // [GitHub](https://github.com/gideon211) |
+| Personal   | [Portfolio](https://gideonkwarteng.vercel.app) // [LinkedIn](https://www.linkedin.com/in/gideonkwarteng/) // [GitHub](https://github.com/gideon211) |
 
 ### Built with
 
