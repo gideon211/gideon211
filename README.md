@@ -1,74 +1,61 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=435&lines=Hi+👋+I'm+Gideon%20Kwarteng%20;Welcome+to+my+profile!" alt="Typing SVG" />
-</h1>
+```
+> ERROR: Booking a Ghana tour means five WhatsApp threads and a bank transfer
+> ERROR: The best restaurant in Accra is invisible to the traveller one street away
+> ERROR: Suppliers run bookings, payouts and reviews out of notebooks
+> ERROR: Discovery, checkout, support and refunds live on four different sites
 
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/198654927?u=c0b258fe791cb13bdb8b8a79e764a3928cd3bd91&v=4" width="150" style="border-radius: 50%;" alt="Gideon Kwarteng " />
-</p>
+> SOLUTION: Build the marketplace that puts all four in one place.
+> STATUS: Shipping...
+```
 
-## 👨‍💻 About Me
+<div align="center">
 
-Backend / Full-Stack Developer 
+[![Portfolio](https://img.shields.io/badge/gideonkwarteng.vercel.app-%232b2b2b.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gideonkwarteng.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gideon211)
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=16a34a&height=240&section=header&text=Gideon%20Kwarteng&fontSize=52&fontColor=ffffff&desc=Building%20the%20travel%20marketplace%20for%20Ghana%20%26%20Africa&descSize=20&descAlignY=68&fontAlignY=38" alt="Gideon Kwarteng — building the travel marketplace for Ghana and Africa" />
 
-- 🌐 Check out my [website](https://gideonkwarteng.vercel.app/)
-- 👥 **4** followers · **6** following
+</div>
 
-## 🛠️ Languages & Tools
+### Deployed Products
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+```diff
++ TravioGhana (Storefront)
+  - Tours, places, restaurants and stays in one booking flow: 231 Ghana places
+    with Tripadvisor-backed ratings, live availability and Stripe checkout.
 
++ TravioAfrica (Marketplace)
+  - The multi-country travel marketplace the Ghana storefront runs on.
 
-## 📊 GitHub Stats
++ Supplier Portal
+  - Suppliers list products, manage availability, get approved and get paid from
+    one dashboard, with payout and moderation workflows instead of email.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/premium-card?username=gideon211&theme=aurora" alt="GitHub Stats" />
-</p>
++ Creator Dashboard
+  - Creators publish what they recommend and see how it performs.
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/languages?username=gideon211&theme=aurora" alt="Top Languages" />
-</p>
++ Admin Console
+  - Bookings, suppliers, payouts, reviews and revenue in one console, updated in
+    real time.
 
-## 🚀 Featured Projects
++ Expedition Go Fleet
+  - Vehicle maintenance and staff operations for the tour fleet, with an
+    immutable audit trail.
 
-### [EcomStore-project](https://github.com/glaurios/EcomStore-project) `JavaScript`
-No description provided
-⭐ 0 | 🍴 0
++ Expedition Sales
+  - A reception sales ledger where every booking reference is verified against
+    the booking system before a sale is accepted.
+```
 
-### [EcomStore](https://github.com/gideon211/EcomStore) `JavaScript`
-No description provided
-⭐ 0 | 🍴 0
+### Quick Links
 
-### [duksShopback-end](https://github.com/gideon211/duksShopback-end) `JavaScript`
-No description provided
-⭐ 0 | 🍴 0
+| Category   | Links |
+| ---------- | ----- |
+| Storefront | [TravioGhana](https://www.travioghana.com) // [TravioAfrica](https://travioafrica.com) |
+| Partners   | [Supplier Portal](https://supplier.travioghana.com) |
+| Source     | [Storefront](https://github.com/Expedition-Go-Tours/TravioGhana-Store) // [API](https://github.com/Expedition-Go-Tours/Expedition-Go-Backend-v2) // [Admin](https://github.com/Expedition-Go-Tours/TravioGhana-Admin) // [Fleet](https://github.com/Expedition-Go-Tours/Expedition-Go-Fleet-Management-System) |
+| Personal   | [Portfolio](https://gideonkwarteng.vercel.app) // [GitHub](https://github.com/gideon211) |
 
-### [Updated_duks-backend](https://github.com/gideon211/Updated_duks-backend) `JavaScript`
-No description provided
-⭐ 0 | 🍴 0
+### Built with
 
-### [Gideon-Portfolio](https://github.com/gideon211/Gideon-Portfolio) `TypeScript`
-No description provided
-⭐ 0 | 🍴 0
-
-
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=gideon211&theme=aurora&mode=light" /><img src="https://www.gitskins.com/api/section/heatmap?username=gideon211&theme=aurora" alt="gideon211 contribution activity" /></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=gideon211&theme=aurora&mode=light" /><img src="https://www.gitskins.com/api/section/highlights?username=gideon211&theme=aurora" alt="gideon211 highlights" /></picture>
-</p>
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=gideon211&theme=aurora&website=https%3A%2F%2Fgideonkwarteng.vercel.app%2F&mode=light" /><img src="https://www.gitskins.com/api/section/social?username=gideon211&theme=aurora&website=https%3A%2F%2Fgideonkwarteng.vercel.app%2F" alt="gideon211 social links" /></picture>
-</p>
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gideon211) [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gideonkwarteng.vercel.app/)
-
----
-
-<p align="center">Profile README generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></p>
+`TypeScript` · `JavaScript` · `Python` · `React` · `Node.js` · `Express` · `PostgreSQL/PostGIS` · `Prisma` · `Redis` · `Stripe` · `Tailwind CSS`
