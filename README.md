@@ -1,20 +1,20 @@
 ```
 > ERROR: Booking a Ghana tour means five WhatsApp threads and a bank transfer
-> ERROR: The best restaurant in Accra is invisible to the traveller one street away
-> ERROR: Suppliers run bookings, payouts and reviews out of notebooks
-> ERROR: Discovery, checkout, support and refunds live on four different sites
+> ERROR: A restaurant two streets away is invisible to the traveller next door
+> ERROR: Suppliers run bookings, payouts and reviews in notebooks
+> ERROR: Travellers plan whole Ghana trips on screenshots and group chats
+> ERROR: Good software never reaches the people building the industry
 
-> SOLUTION: Build the marketplace that puts all four in one place.
-> STATUS: Shipping...
+> SOLUTION: Build the marketplace that runs Ghana's travel trade.
+> STATUS: Shipping solutions...
 ```
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/gideonkwarteng.vercel.app-%232b2b2b.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gideonkwarteng.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gideon211)
+[![Portfolio](https://img.shields.io/badge/gideonkwarteng.vercel.app-%232b2b2b.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gideonkwarteng.vercel.app)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=16a34a&height=240&section=header&text=Gideon%20Kwarteng&fontSize=52&fontColor=ffffff&desc=Building%20the%20travel%20marketplace%20for%20Ghana%20%26%20Africa&descSize=20&descAlignY=68&fontAlignY=38" alt="Gideon Kwarteng — building the travel marketplace for Ghana and Africa" />
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=300&section=header&text=Building%20Better%20Travel&fontSize=60&animation=fadeIn&desc=Gideon%20Kwarteng&descSize=30&descAlignY=65&fontAlignY=35" alt="Gideon Kwarteng — Building Better Travel"/>
 </div>
 
 ### Deployed Products
